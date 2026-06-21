@@ -1,0 +1,10 @@
+periodo,indicador,valor,unidad
+2024-08-01 a 2024-12-31,Solicitudes recibidas,21864,cantidad
+2024-08-01 a 2024-12-31,Clasificadas como Ley Karin,9151,cantidad
+2024-08-01 a 2024-12-31,No clasificadas como Ley Karin,7679,cantidad
+2024-08-01 a 2024-12-31,Pendientes de clasificación,5034,cantidad
+2024-08-01 a 2024-12-31,Denuncias en tramitación,3804,cantidad
+2024-08-01 a 2024-12-31,Fiscalizaciones realizadas,326,cantidad
+2024-08-01 a 2024-12-31,Fiscalizaciones con multas,228,cantidad
+2024-08-01 a 2024-12-31,Materias sancionadas,323,cantidad
+2024-08-01 a 2024-12-31,Monto recaudado por multas,707012346,CLP

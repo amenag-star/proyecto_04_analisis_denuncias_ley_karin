@@ -1,0 +1,6 @@
+data/raw/* 
+!data/raw/README.md 
+docs/*.pdf 
+**/.ipynb_checkpoints/ 
+__pycache__/ 
+outputs/reportes/textos_clave_2025/ 
